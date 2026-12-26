@@ -284,7 +284,7 @@ class TochariskaGlosa
                 }
                 else
                 {
-                    System.out.println ("Sadly, that's wrong; the present tense of root " + rot + "is " + presens + ".");
+                    System.out.println ("Sadly, that's wrong; the present tense of root " + rot + " is " + presens + ".");
                 }
                 System.out.println ("And the preterite? Maybe you know that one?");
                 if (impa.nextLine ().equalsIgnoreCase (preteritum))
@@ -293,7 +293,7 @@ class TochariskaGlosa
                 }
                 else
                 {
-                    System.out.println ("Nope, wrong, I'm afraid. The root " + rot + "has " + preteritum + "as its preterite.");
+                    System.out.println ("Nope, wrong, I'm afraid. The root " + rot + " has " + preteritum + "as its preterite.");
                 }
             }
             else
@@ -307,7 +307,7 @@ class TochariskaGlosa
         
         if (trngsSlag == 1)
         {
-            System.out.println ("The root " + rot + " the present tense form " + presens + ". Do you know its preterite?");
+            System.out.println ("The root " + rot + " has the present tense form " + presens + ". Do you know its preterite?");
             if (impa.nextLine().equalsIgnoreCase (preteritum))
             {
                 System.out.println ("Yes! Nice");
@@ -337,7 +337,7 @@ class TochariskaGlosa
                 System.out.println ("Do you know what it is in the preterite?");
                 if (impa.nextLine().equalsIgnoreCase (preteritum))
                 {
-                    System.out.println ("Yes! Correct on the preterite, too!");
+                    System.out.println ("Yes! Correct on the preterite!");
                 }
                 else
                 {
