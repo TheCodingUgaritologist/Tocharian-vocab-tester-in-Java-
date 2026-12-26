@@ -275,14 +275,14 @@ class TochariskaGlosa
                         System.out.println ("Nix, den andra betydelsen är " + betydelse2 + "!");
                     }
                 }
-                System.out.println ("Vet du presensformen också?");
+                System.out.println ("Vet du presensformen?");
                 if (impa.nextLine ().equalsIgnoreCase (presens))
                 {
                     System.out.println ("Rätt!");
                 }
                 else
                 {
-                    System.out.println ("Tyvärr inte; presensformen av roten " + rot + "är " + presens + ".");
+                    System.out.println ("Tyvärr inte; presensformen av roten " + rot + " är " + presens + ".");
                 }
                 System.out.println ("Och preteritumformen? Den kan du kanske?");
                 if (impa.nextLine ().equalsIgnoreCase (preteritum))
@@ -291,7 +291,7 @@ class TochariskaGlosa
                 }
                 else
                 {
-                    System.out.println ("Nej, fel. Roten " + rot + "har " + preteritum + "som preteritumform.");
+                    System.out.println ("Nej, fel. Roten " + rot + " har " + preteritum + " som preteritumform.");
                 }
             }
             else
@@ -335,7 +335,7 @@ class TochariskaGlosa
                 System.out.println ("Vet du vad den heter i preteritum?");
                 if (impa.nextLine().equalsIgnoreCase (preteritum))
                 {
-                    System.out.println ("Yes! Rätt på preteritum också!");
+                    System.out.println ("Yes! Rätt på preteritum! Vackert!");
                 }
                 else
                 {
