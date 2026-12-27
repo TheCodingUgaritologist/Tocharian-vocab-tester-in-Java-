@@ -275,7 +275,7 @@ class TochariskaGlosa
                         System.out.println ("Nix, den andra betydelsen är " + betydelse2 + "!");
                     }
                 }
-                System.out.println ("Vet du presensformen?");
+                System.out.println ("Vet du presensformen, när vi nu talar om det?");
                 if (impa.nextLine ().equalsIgnoreCase (presens))
                 {
                     System.out.println ("Rätt!");
