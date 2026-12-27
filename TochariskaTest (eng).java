@@ -277,7 +277,7 @@ class TochariskaGlosa
                         System.out.println ("Nope, the second meaning is " + betydelse2 + "!");
                     }
                 }
-                System.out.println ("Do you know the present tense form?");
+                System.out.println ("Speaking of... Do you know the present tense form?");
                 if (impa.nextLine ().equalsIgnoreCase (presens))
                 {
                     System.out.println ("Correct!");
