@@ -293,7 +293,7 @@ class TochariskaGlosa
                 }
                 else
                 {
-                    System.out.println ("Nope, wrong, I'm afraid. The root " + rot + " has " + preteritum + "as its preterite.");
+                    System.out.println ("Nope, wrong, I'm afraid. The root " + rot + " has " + preteritum + " as its preterite.");
                 }
             }
             else
